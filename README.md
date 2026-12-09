@@ -10,7 +10,7 @@ Visitors checking item counter
 
 # Installation::<hr>
 <ul dir="auto">
-<li>Create a folder named Custom under package></li>
+<li>Create a folder named Custom under packages></li>
 <li>Download and extract the zip file into Custom folder</li>
 <li>composer.json: Add "Custom\\ItemOnlineUsers\\": "packages/Custom/ItemOnlineUsers/src/" under "autoload" -> "psr-4"
 </li>
