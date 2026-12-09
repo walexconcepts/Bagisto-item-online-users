@@ -1,7 +1,7 @@
 # Bagisto-item-online-users
 Visitors checking item counter
 
-Requirements::
+# Requirements::
 <hr>
 <ul dir="auto">
 <li>PHP: 8.3 or higher</li>
