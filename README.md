@@ -1,11 +1,14 @@
 # Bagisto-item-online-users
 Visitors checking item counter
 Create functionality to identify how many other users are checking particular product. This information is then shown on item page to make items more attractive. Module calculate number of users based on their IP address those has opened item page in last 30 minutes. Message is shown on product details page in format "XY people currently watching this item.", in order to make item more attractive and that other people are checking same item as well - There are many configuration options for message box:
-Threshold limit - define for how many minutes is user considered as "online" for listing.
-Type of box - floating or inline
-Color scheme - dark or light
-Position - select corner for floating box
-Hook, Automatic fade out, Count only logged
+<ul dir="auto">
+<li>Threshold limit - define for how many minutes is user considered as "online" for listing.
+</li>
+<li>Type of box - floating or inline</li>
+<li>Color scheme - dark or light</li>
+<li>Position - select corner for floating box</li>
+<li>Hook, Automatic fade out, Count only logged</li>
+</ul>
 
 # Requirements::
 <ul dir="auto">
