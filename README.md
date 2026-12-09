@@ -25,8 +25,6 @@ Visitors checking item counter
   </ul>
 </li>
   
-
-<li><a href="https://github.com/walexconcepts/wordpress-webdesign-calculator">Webdesign Calculator</a></li>
 </ul>
 
 
